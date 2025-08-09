@@ -1,0 +1,40 @@
+/* styles.css */
+
+/* Menargetkan div yang membungkus tombol Streamlit untuk gaya yang lebih andal */
+div[data-testid="stButton"]>button {
+    /* Properti dasar tombol */
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    /* 8px */
+    padding: 0.75rem 1rem;
+    /* 12px 16px */
+    font-weight: bold;
+
+    /* Latar belakang gradasi */
+    background-image: linear-gradient(to right, #4f46e5, #3b82f6);
+    /* Gradasi dari Indigo ke Biru */
+
+    /* Efek bayangan untuk memberikan kedalaman */
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+
+    /* Transisi halus untuk semua perubahan properti */
+    transition: all 0.3s ease-in-out;
+}
+
+/* Efek saat kursor mouse berada di atas tombol (hover) */
+div[data-testid="stButton"]>button:hover {
+    /* Gradasi sedikit lebih gelap untuk umpan balik */
+    background-image: linear-gradient(to right, #4338ca, #2563eb);
+
+    /* Bayangan yang lebih menonjol dan tombol sedikit terangkat */
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    transform: translateY(-2px);
+}
+
+/* Efek saat tombol ditekan (active) */
+div[data-testid="stButton"]>button:active {
+    /* Mengembalikan posisi tombol dan bayangan ke semula untuk efek "menekan" */
+    transform: translateY(0px);
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}

@@ -1,0 +1,9 @@
+# Mengabaikan folder virtual environment
+env/
+
+# Mengabaikan file cache Python
+__pycache__/
+*.pyc
+
+# Mengabaikan file ipynb
+23611077_Hilal Azhar Fawaz_UAS.*
